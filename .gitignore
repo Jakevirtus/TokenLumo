@@ -1,0 +1,65 @@
+# Security & credentials
+ide/
+statsig/
+telemetry/
+.credentials.json
+/.mcp.json
+/.mcp.bot.json
+.env
+*.key
+credentials.json
+secrets/
+
+# User data (privacy)
+projects/
+projects-registry.json
+projects.md
+project-ideas.md
+backlog.md
+!skills/project-initialization/assets/new-project/backlog.md
+!.agents/skills/project-initialization/assets/new-project/backlog.md
+history.jsonl
+todos/
+plans/
+file-history/
+plugins/
+stats-cache.json
+
+# Session & runtime
+session-env/
+shell-snapshots/
+
+# Debug & cache
+debug/
+downloads/
+tmp/
+
+# System
+.DS_Store
+*.lock
+
+# Local settings
+settings.json
+!skills/project-initialization/assets/new-project/.claude/settings.json
+!.agents/skills/project-initialization/assets/new-project/.claude/settings.json
+settings.local.json
+
+# Host-local Codex sync state, including preserved old* trees
+**/.codex/.sync/
+.codex/config.toml
+
+# TokenLumo local project notes
+.ai-dev-memory/
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.log
+*.zip
+*.bundle
+node_modules/
+coverage/
+__pycache__/
+*.pyc
+.venv/
